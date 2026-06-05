@@ -1,5 +1,6 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+  <!-- Sua imagem PNG do Miles Morales -->
+  <img height="180" src="https://freepngimg.com/thumb/spiderman/104495-spider-man-miles-morales-free-photo.png" alt="Spider-Man Miles Morales" />
 </div>
 
 ### <div align="center">
