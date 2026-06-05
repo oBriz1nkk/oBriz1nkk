@@ -3,8 +3,13 @@
 </div>
 
 ### <div align="center">
-  <!-- Ícone do YouTube (Deixei o do LinkedIn/Twitter caso queira colocar seus links depois, ou pode só apagar as linhas se não usar) -->
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+  <!-- Botões de Redes Sociais Centralizados com links reais -->
+  <a href="https://www.youtube.com/@BryanSemFiltro" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo" />
+  </a>
+  <a href="https://www.instagram.com/obriz1nkk_/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
+  </a>
 </div>
 
 ### <div align="center">
@@ -12,7 +17,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=oBriz1nkk.oBriz1nkk&"  />
 </div>
 
-### <h1 align="center">Hey there! 👋 Eu sou o Bryan</h1>
+### <h1 align="center">Olá, pessoal! 👋 Eu sou o Bryan</h1>
 
 ### <h3 align="left">👨‍💻 Sobre Mim</h3>
 
@@ -26,26 +31,17 @@
 
 ### <h3 align="left">🛠️ Tecnologias e Ferramentas</h3>
 
-### <div align="left">
-  <!-- HTML5 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" height="45" alt="html5 logo"  />
-  <img width="12" />
-  <!-- CSS3 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" height="45" alt="css3 logo"  />
-  <img width="12" />
-  <!-- JavaScript -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <!-- Python -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="45" alt="python logo"  />
-  <img width="12" />
-  <!-- MySQL / SQL -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="45" alt="mysql logo"  />
-</div>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" height="45" alt="html5 logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" height="45" alt="css3 logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="45" alt="python logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="45" alt="mysql logo" />
+</p>
 
 ### <h3 align="left">🔥 Meus Status do GitHub :</h3>
 
 ### <div align="center">
-  <!-- Gráfico de Streak atualizado para o seu usuário -->
-  <img src="https://streak-stats.demolab.com?user=oBriz1nkk&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <!-- Gráfico de Streak atualizado para o idioma Português (pt_BR) -->
+  <img src="https://streak-stats.demolab.com?user=oBriz1nkk&locale=pt_BR&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
