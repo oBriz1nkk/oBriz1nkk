@@ -131,13 +131,9 @@ Experimentos envolvendo desenvolvimento de jogos, automações e outras ideias.
 
 # 📫 Contato
 
-📧 **Seu e-mail**
+📧 bryan.pereira.dev@gmail.com
 
-💼 LinkedIn
-
-💻 GitHub
-
-📺 YouTube
+💼 LinkedIn: https://www.linkedin.com/in/bryanhgp-dev/
 
 ---
 
